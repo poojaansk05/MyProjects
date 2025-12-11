@@ -1,0 +1,9 @@
+Sample Notes for AI Study Buddy
+
+This short sample contains three small paragraphs about machine learning basics.
+
+1) Machine learning is a field of AI that focuses on building systems that learn from data.
+
+2) Supervised learning uses labeled data to train models, while unsupervised learning finds patterns without labels.
+
+3) Common algorithms include linear regression, decision trees, and neural networks.
